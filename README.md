@@ -35,7 +35,7 @@ Then the questions became personal. My social media account was compromised, and
 
 Those experiences changed how I approach technology. **I don't want to stop at identifying a vulnerability. I want to understand the system, build a better one, and test whether the fix actually holds.**
 
-Today, I'm pursuing an **MS in Computer Science with a cybersecurity specialization at Arizona State University**, graduating in **December 2027**. I began working on research with a professor in **October 2026**. My work connects software engineering, cloud security, digital forensics, explainable AI, and applied research.
+Today, I'm pursuing an **MS in Computer Science with a cybersecurity specialization at Arizona State University**, graduating in **December 2027**. I began collaborating with Prof. Gail-Joon Ahn on AI security research in **October 2026**. My work connects software engineering, cloud security, digital forensics, explainable AI, and applied research.
 
 **My principle:** Build thoughtfully. Test rigorously. Secure by design.
 
@@ -91,7 +91,7 @@ That means connecting cloud automation, access controls, incident-response workf
 
 **Problem:** Cloud incidents demand timely evidence collection without sacrificing scope control or integrity.
 
-**Approach:** An event-driven AWS investigation workflow using Lambda and EventBridge, scoped evidence handling, and hash-chain verification.
+**Approach:** An AWS Academy lab demonstrating an event-driven investigation workflow using Lambda and EventBridge, scoped evidence handling, and hash-chain verification.
 
 **Evidence:** [Architecture, implementation and incident walkthrough](https://github.com/mansi200304/cloud-forensics-pipeline)
 
@@ -139,6 +139,7 @@ I prefer work you can examine over claims you have to take on trust. My [interac
 | **IAMSentry** | Static inspection of AWS IAM policies for risky permissions |
 | **Cloud Fraud & Abuse Analyzer** | Anomaly detection, machine learning, and explainability experiments |
 | **BankSim Fraud-Detection Ensemble** | Comparative approaches to suspicious-transaction detection |
+| **[Threat Radar](https://mansi200304.github.io/mansi-s_portfolio/#threat-radar)** | Simulated threat activity dashboard |
 | **Interactive investigations** | Follow evidence and make decisions through guided security cases |
 
 **[Open the interactive workstation](https://mansi200304.github.io/mansi-s_portfolio/)**
@@ -222,6 +223,6 @@ I am curious by nature, drawn to complex problems, and always looking for anothe
 
 **Build thoughtfully. Test rigorously. Secure by design.**
 
-[Portfolio](https://mansi200304.github.io/mansi-s_portfolio/) · [Projects](https://github.com/mansi200304?tab=repositories) · [LinkedIn](https://linkedin.com/in/mansiganganayak) · [Email](mailto:mnayak12@asu.edu)
+[Portfolio](https://mansi200304.github.io/mansi-s_portfolio/) · [Google Scholar](https://scholar.google.com/citations?user=JWXiK9AAAAAJ) · [Projects](https://github.com/mansi200304?tab=repositories) · [LinkedIn](https://linkedin.com/in/mansiganganayak) · [Email](mailto:mnayak12@asu.edu)
 
 </div>
